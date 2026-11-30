@@ -1,0 +1,15 @@
+# Maven
+target/
+
+# Keys nunca vão para o repositório
+.env
+*.key
+master.key
+replicas.txt
+catalogo.txt
+registos.log
+eventos-lider.txt
+eventos-*.txt
+selados/
+dados-*/
+test/
